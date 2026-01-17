@@ -1,0 +1,77 @@
+{
+    "name": "@cd-sigmadev007/turbo-ui",
+    "version": "1.0.0",
+    "description": "Reusable UI component library with Tailwind CSS styling for Turbo brand identity",
+    "type": "module",
+    "main": "./dist/index.js",
+    "module": "./dist/index.esm.js",
+    "types": "./dist/index.d.ts",
+    "exports": {
+        ".": {
+            "import": "./dist/index.esm.js",
+            "require": "./dist/index.js",
+            "types": "./dist/index.d.ts"
+        },
+        "./styles": "./src/styles/index.css",
+        "./tailwind": "./tailwind.config.ts"
+    },
+    "files": [
+        "dist",
+        "tailwind.config.ts",
+        "README.md"
+    ],
+    "scripts": {
+        "build": "vite build && tsc --emitDeclarationOnly --outDir dist",
+        "dev": "vite build --watch",
+        "prepublishOnly": "npm run build",
+        "lint": "eslint src --ext .ts,.tsx",
+        "format": "prettier --write \"src/**/*.{ts,tsx}\""
+    },
+    "keywords": [
+        "react",
+        "ui-components",
+        "tailwindcss",
+        "component-library",
+        "design-system"
+    ],
+    "author": "",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/cd-sigmadev007/turbo-ui.git"
+    },
+    "publishConfig": {
+        "registry": "https://npm.pkg.github.com"
+    },
+    "peerDependencies": {
+        "react": "^18.0.0 || ^19.0.0",
+        "react-dom": "^18.0.0 || ^19.0.0"
+    },
+    "dependencies": {
+        "@tanstack/match-sorter-utils": "^8.19.4",
+        "@tanstack/react-table": "^8.21.3",
+        "clsx": "^2.1.1",
+        "dayjs": "^1.11.19",
+        "react-day-picker": "^9.8.1",
+        "react-tooltip": "^5.29.1",
+        "tailwind-merge": "^3.3.1",
+        "wavesurfer.js": "^7.11.1",
+        "zustand": "^5.0.7"
+    },
+    "devDependencies": {
+        "@tailwindcss/postcss": "^4.1.18",
+        "@types/lodash": "^4.17.23",
+        "@types/node": "^24.2.1",
+        "@types/react": "^19.0.8",
+        "@types/react-dom": "^19.0.3",
+        "@vitejs/plugin-react": "^4.3.4",
+        "autoprefixer": "^10.4.23",
+        "class-variance-authority": "^0.7.1",
+        "loadsh": "^0.0.4",
+        "lodash": "^4.17.21",
+        "postcss": "^8.5.6",
+        "tailwindcss": "^4.1.18",
+        "typescript": "^5.9.2",
+        "vite": "^6.3.5"
+    }
+}

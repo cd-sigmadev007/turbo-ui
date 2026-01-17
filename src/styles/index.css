@@ -1,0 +1,26 @@
+/* Main styles entry point for Turbo UI library */
+
+/* Import Tailwind base */
+@import 'tailwindcss';
+
+/* Import component-specific styles */
+@import './buttons.css';
+@import './input.css';
+@import './table.css';
+@import './pagination.css';
+@import './datapicker.css';
+@import './card.css';
+
+/* Import react-tooltip styles */
+@import 'react-tooltip/dist/react-tooltip.css';
+
+/* Base theme styles */
+.theme-dark,
+.theme-light {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Ensure theme classes work at root level */
+:root {
+    --rt-opacity: 1 !important;
+}
